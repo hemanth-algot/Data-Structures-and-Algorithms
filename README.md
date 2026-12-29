@@ -22,14 +22,17 @@ DSA practice problems and solutions from LeetCode in C++
 ## Tree
 |  |
 | ------- |
+| [0199-binary-tree-right-side-view](https://github.com/hemanth-algot/Data-Structures-and-Algorithms/tree/master/0199-binary-tree-right-side-view) |
 | [1029-vertical-order-traversal-of-a-binary-tree](https://github.com/hemanth-algot/Data-Structures-and-Algorithms/tree/master/1029-vertical-order-traversal-of-a-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0199-binary-tree-right-side-view](https://github.com/hemanth-algot/Data-Structures-and-Algorithms/tree/master/0199-binary-tree-right-side-view) |
 | [1029-vertical-order-traversal-of-a-binary-tree](https://github.com/hemanth-algot/Data-Structures-and-Algorithms/tree/master/1029-vertical-order-traversal-of-a-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0199-binary-tree-right-side-view](https://github.com/hemanth-algot/Data-Structures-and-Algorithms/tree/master/0199-binary-tree-right-side-view) |
 | [1029-vertical-order-traversal-of-a-binary-tree](https://github.com/hemanth-algot/Data-Structures-and-Algorithms/tree/master/1029-vertical-order-traversal-of-a-binary-tree) |
 ## Sorting
 |  |
@@ -38,5 +41,6 @@ DSA practice problems and solutions from LeetCode in C++
 ## Binary Tree
 |  |
 | ------- |
+| [0199-binary-tree-right-side-view](https://github.com/hemanth-algot/Data-Structures-and-Algorithms/tree/master/0199-binary-tree-right-side-view) |
 | [1029-vertical-order-traversal-of-a-binary-tree](https://github.com/hemanth-algot/Data-Structures-and-Algorithms/tree/master/1029-vertical-order-traversal-of-a-binary-tree) |
 <!---LeetCode Topics End-->
